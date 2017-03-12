@@ -1,5 +1,5 @@
 # Base Code
-char data = 0;                //Variable for storing received data
+`char data = 0;                //Variable for storing received data
 void setup() 
 {
   Serial.begin(9600);         //Sets the data rate in bits per second (baud) for serial data transmission
@@ -18,7 +18,7 @@ void loop()
       digitalWrite(13, LOW);   //If value is 0 then LED turns OFF
   }                            
  
-}
+}`
 
 
 
