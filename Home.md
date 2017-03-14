@@ -1,13 +1,14 @@
 Welcome to the bluetoothlcd wiki!
 # Introduction
-This project uses the Arduino Uno R3 microcontroller to toggle a LED via Bluetooth.
+This project uses the Arduino Uno R3 microcontroller to print out a number. The number that it prints out is determined by the hex number sent to the Arduino via Bluetooth. 
+
 # Parts
 1. Arduino Uno R3
 2. HC-05 module
 3. LED
 4. 220 Ohm resistor
 5. Android device
-6. LCD 16x2
+6. 16x2 LCD 
 7. Potentiometer
 
 # Setup 
