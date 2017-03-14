@@ -27,42 +27,42 @@
            lcd.setCursor(0, 1);
            lcd.print("0");
          }
-         else if (data == '2')      //Checks whether value of data is equal to 0
+         else if (data == '2')    
          {
            lcd.setCursor(0, 1);
            lcd.print("2");
          }
-         else if (data == '3')      //Checks whether value of data is equal to 0
+         else if (data == '3')    
          {
            lcd.setCursor(0, 1);
            lcd.print("3");
          }
-         else if (data == '4')      //Checks whether value of data is equal to 0
+         else if (data == '4')      
          {
            lcd.setCursor(0, 1);
            lcd.print("4");
          }
-         else if (data == '5')      //Checks whether value of data is equal to 0
+         else if (data == '5')   
          {
            lcd.setCursor(0, 1);
            lcd.print("5");
          }
-         else if (data == '6')      //Checks whether value of data is equal to 0
+         else if (data == '6')      
          {
            lcd.setCursor(0, 1);
            lcd.print("6");
          }
-         else if (data == '7')      //Checks whether value of data is equal to 0
+         else if (data == '7')     
          {
            lcd.setCursor(0, 1);
            lcd.print("7");
          }
-         else if (data == '8')      //Checks whether value of data is equal to 0
+         else if (data == '8')      
          {
            lcd.setCursor(0, 1);
            lcd.print("8");
          }
-        else if (data == '9')      //Checks whether value of data is equal to 0
+        else if (data == '9')      
          {
            lcd.setCursor(0, 1);
            lcd.print("9");
