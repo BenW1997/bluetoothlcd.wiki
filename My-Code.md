@@ -1,3 +1,5 @@
+The code below is the combination of the two based codes I used with the edits for it to work as I intended for my project.
+
      #include <LiquidCrystal.h>
      char data;                //Variable for storing received data
      LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
