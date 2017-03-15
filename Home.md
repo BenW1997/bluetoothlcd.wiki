@@ -13,7 +13,7 @@ This project uses the Arduino Uno R3 microcontroller to print out a number. The 
 8. [Bluetooth Terminal for HC-05 App](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
 
 # Setup 
-The way the Arduino was set up is shown in the picture below for the bluetooth portion.
+The way the Arduino was set up is shown in the picture below for the bluetooth portion excluding the LED and resistor.
 
 ![](https://301o583r8shhildde3s0vcnh-wpengine.netdna-ssl.com/wp-content/uploads/2016/05/ABB2-min.jpg)
 
