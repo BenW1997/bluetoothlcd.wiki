@@ -1,4 +1,7 @@
 # Bluetooth
+
+The code below shows the base code I used to get the Bluetooth portion to work. I kept everything in the code except for the code within the "IF" block. I changed this to print out something depending on the incoming Bluetooth signal. 
+
     char data = 0;                //Variable for storing received data
     void setup() 
     {
@@ -21,6 +24,9 @@
     }
 
 # LCD
+
+This base code I used for the LCD portion. I copied the first few lines of code to initialize the LCD and LCD library. The other code I adjusted so that it worked the way I wanted it to for my code. A majority of this portion was put in the "IF" block. 
+
     #include <LiquidCrystal.h>
 
     // initialize the library with the numbers of the interface pins
