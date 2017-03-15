@@ -14,7 +14,7 @@
 
   Accessed: 3/13/2017
 
-  App:
+  Bluetooth Terminal HC-05:
       [App Link](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
 
   Accessed: 3/6/2017 - 3/13/2017
