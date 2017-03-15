@@ -9,6 +9,10 @@
 
   Accessed: 3/13/2017
 
+  Ascii:
+      [Ascii Table](http://www.asciitable.com/)
+  Accessed: 3/13/2017
+
   App:
       [App Link](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
 
