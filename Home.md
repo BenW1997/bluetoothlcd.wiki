@@ -12,6 +12,13 @@ This project uses the Arduino Uno R3 microcontroller to print out a number. The 
 7. Potentiometer
 8. [Bluetooth Terminal for HC-05 App](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
 
+# Sensor Technology
+## HC-05
+This bluetooth module uses Bluetooth v2.0. The range is 30 ft. and can transmitt at a speed of 1Mbps. It is powered by a 5V power source.
+
+## LCD
+The LCD has a display of 16 columns by 2 rows. Each thing has 5 by 8 pixels. It uses a 5V DC power source to light use the LCD and backlight. The potentiometer is then used to control the contrast on the display. 
+
 # Setup 
 The way the Arduino was set up is shown in the picture below for the bluetooth portion excluding the LED and resistor.
 
