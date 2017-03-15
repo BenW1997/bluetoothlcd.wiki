@@ -27,3 +27,7 @@ The way the Arduino was set up is shown in the picture below for the bluetooth p
 The LCD was then connected the same as the image below.
 
 ![](https://cdn.instructables.com/F8V/CBXF/IBHRMUOP/F8VCBXFIBHRMUOP.LARGE.jpg)
+
+After everything is connected it should look something like this:
+
+![](https://goo.gl/photos/LawWuc9bAG3k9eTy7)
