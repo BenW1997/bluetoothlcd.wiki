@@ -10,6 +10,7 @@ This project uses the Arduino Uno R3 microcontroller to print out a number. The 
 5. Android device
 6. 16x2 LCD 
 7. Potentiometer
+8. [Bluetooth Terminal for HC-05 App](https://play.google.com/store/apps/details?id=project.bluetoothterminal&hl=en)
 
 # Setup 
 The way the Arduino was set up is shown in the picture below for the bluetooth portion.
